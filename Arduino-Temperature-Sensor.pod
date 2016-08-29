@@ -1,3 +1,0 @@
-Welcome to the Arduino-Thermistor-Temperature-Sensor- wiki!
-
-This Temperature-Sensor was built using the Arduino IDE, Programmed in Python.
